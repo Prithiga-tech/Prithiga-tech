@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Prithiga 👋
 
-<!--
-**Prithiga-tech/Prithiga-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE Student  
+💻 Learning Full Stack Development  
+🌱 Learning Java, Python & Web Development  
 
-Here are some ideas to get you started:
+## Skills
+- HTML
+- CSS
+- JavaScript
+- Java
+- Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- To Do Websites
+- Data visualizations 
+- Login Page
+
+🚀 Goal: Become a Full Stack Developer
