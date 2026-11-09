@@ -92,10 +92,6 @@ A computer-vision project for recognizing traffic signs using a Convolutional Ne
 
 I use GitHub to document my projects, practice version control, maintain project documentation, and continuously improve my development work.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Prithiga-tech&show_icons=true&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Prithiga-tech&layout=compact&hide_border=true)
-
 ---
 
 ## Development Philosophy
