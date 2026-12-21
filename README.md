@@ -1,8 +1,8 @@
-# Hi, I'm Prithiga V
+# Hi, I'm Prithiga
 
 ### Integrated M.Tech CSE Student | Full-Stack Developer | Software & AI Enthusiast
 
-I'm an Integrated M.Tech Computer Science and Engineering student at **VIT Vellore**, interested in building practical software solutions through web development, AI, data-driven applications, and modern technologies.
+I'm an Integrated M.Tech Computer Science and Engineering student, interested in building practical software solutions through web development, AI, data-driven applications, and modern technologies.
 
 I enjoy turning ideas into working projects, learning new technologies through hands-on development, and continuously improving my problem-solving and programming skills.
 
